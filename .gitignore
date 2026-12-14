@@ -1,0 +1,39 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# AI model weights
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.ckpt
+
+# Datasets and generated files
+Dataset/
+dataset/
+datasets/
+uploads/
+outputs/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+pillow
+numpy
+opencv-python-headless
+torch>=2.6
+timm
+google-genai
+
+albumentations>=2,<3
